@@ -4,7 +4,7 @@
 
 尽毕生所能，愿快乐与你相伴
 
-后端 · 边缘计算 · 开发者工具
+云计算，运维，设计，前端，后端，安全
 
 [CloudSSH](https://github.com/duskroot/CloudSSH) ·
 [feishu-sso](https://github.com/duskroot/feishu-sso) ·
