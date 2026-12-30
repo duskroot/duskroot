@@ -35,11 +35,7 @@
 
 ## 技术栈
 
-`Go` `TypeScript` `Rust` `Vue` `Cloudflare Workers` `Docker` `MySQL` `Redis`
+`Go` `Rust` `Vue` `Cloudflare Workers` `Docker` `MySQL` `Redis` `k8s`
 
-## 仓库怎么看
-
-- **原创项目**：上面精选列表里的仓库
-- **实验与镜像**：Fork 或早期工具仓库，默认不作为代表作
 
 欢迎通过 Issue 交流具体项目问题。
