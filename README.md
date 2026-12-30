@@ -9,7 +9,6 @@
 [CloudSSH](https://github.com/duskroot/CloudSSH) ·
 [feishu-sso](https://github.com/duskroot/feishu-sso) ·
 [eos-conf](https://github.com/duskroot/eos-conf) ·
-[table-server](https://github.com/duskroot/table-server)
 
 </div>
 
@@ -28,14 +27,11 @@
 | [CloudSSH](https://github.com/duskroot/CloudSSH) | 基于 Cloudflare Workers 的 Web SSH 终端，打开浏览器即可管理服务器 | TypeScript · Workers · xterm.js |
 | [feishu-sso](https://github.com/duskroot/feishu-sso) | 企业内部 SSO 网关，飞书 OAuth 登录，JWT Cookie 与多实例部署 | Go · Hertz · Vue 3 |
 | [eos-conf](https://github.com/duskroot/eos-conf) | 轻量配置中心：管理后台 + 微服务启动时拉取配置 | Rust · Workers · D1 · KV |
-| [table-server](https://github.com/duskroot/table-server) | 桌面派对游戏后端，服务端权威，插件化规则 | Go · MySQL · Redis |
-| [gamelist](https://github.com/duskroot/gamelist) | 开局客户端：可玩 H5，以及用于微信小游戏的 Cocos 工程 | TypeScript · Cocos |
 
 ## 最近在做
 
 - 把 CloudSSH 做成更完整的浏览器运维入口
 - 用 eos-conf 给微服务提供启动配置
-- 完善开局：table-server 规则插件 + gamelist 客户端
 
 ## 技术栈
 
